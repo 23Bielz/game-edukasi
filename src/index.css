@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Nunito', sans-serif;
+  --animate-shake: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+  --animate-shake: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+  --animate-float-up: float-up 1s ease-out forwards;
+  --animate-fade-in: fade-in 0.8s ease-out forwards;
+}
+
+@keyframes shake {
+  10%, 90% { transform: translate3d(-1px, 0, 0); }
+  20%, 80% { transform: translate3d(2px, 0, 0); }
+  30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+  40%, 60% { transform: translate3d(4px, 0, 0); }
+}
+
+@keyframes float-up {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-40px) scale(1.5); opacity: 0; }
+}
+
+@keyframes fade-in {
+  0% { opacity: 0; transform: translateY(15px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Welcome Screen - Glassmorphism Card */
+.welcome-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 2rem;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(255, 255, 255, 0.3) inset;
+}
+
+@media (max-width: 480px) {
+  .welcome-card {
+    margin: 1rem;
+    padding: 2rem 1.5rem;
+  }
+}
+
+/* Category Card - Kelas 1-2 (Blue Glow) */
+.category-card-blue {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(59, 130, 246, 0.15);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  box-shadow:
+    0 8px 32px rgba(59, 130, 246, 0.12),
+    0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+  transition: all 0.3s ease;
+}
+
+.category-card-blue:hover {
+  transform: scale(1.03);
+  border-color: rgba(59, 130, 246, 0.35);
+  box-shadow:
+    0 12px 40px rgba(59, 130, 246, 0.25),
+    0 0 24px rgba(59, 130, 246, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+}
+
+/* Category Card - Kelas 5-6 (Purple Glow) */
+.category-card-purple {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(147, 51, 234, 0.15);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  box-shadow:
+    0 8px 32px rgba(147, 51, 234, 0.12),
+    0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+  transition: all 0.3s ease;
+}
+
+.category-card-purple:hover {
+  transform: scale(1.03);
+  border-color: rgba(147, 51, 234, 0.35);
+  box-shadow:
+    0 12px 40px rgba(147, 51, 234, 0.25),
+    0 0 24px rgba(147, 51, 234, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+}
